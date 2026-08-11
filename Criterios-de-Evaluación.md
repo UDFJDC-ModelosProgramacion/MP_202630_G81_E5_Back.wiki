@@ -1,4 +1,4 @@
-## Modelo UML
+## UML
 
 ---
 
@@ -8,6 +8,7 @@
 ---
 
 ## Glossary of terms 
+
 1. **Person:** Superclass grouping common contact data for anyone interacting with the system (adopter or veterinarian), avoiding duplicated attributes.
 
 2. **Shelter:** Organization that registers available pets, manages its veterinary team, and coordinates the adoption process.
@@ -47,4 +48,9 @@
 
 1. Is trial cohabitation mandatory before every adoption, or can each shelter decide case by case whether it applies?
 
+2. Can the same veterinarian be assigned to adoptions from different shelters, or only to those of their own shelter?
+
+3. If a pet is returned and later adopted again, is the medical/vaccination history kept or reset?
+
+4.Is there an "adoption request" step that must be approved before starting cohabitation or the formal adoption, or does the process start directly?
 
