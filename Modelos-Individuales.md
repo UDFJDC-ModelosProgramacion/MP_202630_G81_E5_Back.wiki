@@ -9,5 +9,6 @@
 
 ## Modelo Angela Sofía Puentes
 <img width="2440" height="2066" alt="PetsUML" src="https://github.com/user-attachments/assets/d4d3d2f1-52b8-442d-a982-d64abf4075ff" />
+
 ## Modelo Sharon Stefany Castilla
 <img width="2376" height="2887" alt="Diagrama en blanco (2)" src="https://github.com/user-attachments/assets/7939d26b-f782-48bb-b1af-a4b0336f350c" />
