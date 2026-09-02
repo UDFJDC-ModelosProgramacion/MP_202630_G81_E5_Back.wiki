@@ -16,6 +16,6 @@
 | Person | Persona 4 |
 | TrialCohabitation | Persona 4 |
 | Notification | Persona 4 |
-| Veterinarian | Sneyder |
-| VaccinationRecord | Sneyder|
-| LifeEvent | Sneyder |
+| Veterinarian | Sneyder Mendez|
+| VaccinationRecord | Sneyder Mendez|
+| LifeEvent | Sneyder Mendez |
