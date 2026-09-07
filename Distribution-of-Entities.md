@@ -3,10 +3,10 @@
 | Pet | Kevin Zambrano |
 | Photo | Kevin Zambrano |
 | Video | Kevin Zambrano |
-| Review | Kevin Zambrano |
 | Shelter | Ángela Sofía Puentes |
 | ShelterEvent | Ángela Sofía Puentes |
 | Message | Ángela Sofía Puentes |
+| Review | Mauricio Hernandez |
 | Adoption |Mauricio Hernandez |
 | ReturnRecord | Mauricio Hernandez |
 | Adopter | Sharon Stefany Castilla |
