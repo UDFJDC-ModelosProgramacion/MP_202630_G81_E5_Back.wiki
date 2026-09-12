@@ -27,6 +27,35 @@
 | Review | get | El `adopter` debe existir; la `review` debe pertenecer a ese `adopter` | Mauricio Hernandez |
 | Review | update | La `review` debe existir y pertenecer al `adopter` indicado; `rating` entre 1 y 5 | Mauricio Hernandez |
 | Review | delete | La `review` debe existir y pertenecer al `adopter` indicado| Mauricio Hernandez|
-| Adoption | create | `pet`, `adopter` y `responsibleVeterinarian` deben existir; el `pet` debe estar disponible (`available = true`); al ccrear se marca `pet.available = false`; `date` obligatoria| Mauricio Hernandez|
+| Adoption | create | `pet`, `adopter` y `responsibleVeterinarian` deben existir; el `pet` debe estar disponible (`available = true`); al crear se marca `pet.available = false`; `date` obligatoria| Mauricio Hernandez|
 |Adoption| get| Excepcion si no existe| Mauricio Hernandez|
-
+|Adoption| update | La `adoption` debe existir; no se permite reasignar `pet` ni `adopter` desde este método; `status` debe ser un valor válido | Mauricio Hernandez | 
+| Adoption | delete | `returnRecord` y `trialCohabitation` tienen `cascade = ALL, orphanRemoval` y se eliminan en cascada; al eliminar; si el `pet` no tiene otra adopción activa se restaura `pet.available = true`|Mauricio Hernandez|
+|ReturnRecord | create | La `adoption` debe existir y no tener ya un `returnRecord`; `date` y `reason` son obligatorios; al crear se marca `adoption.status = "RETURNED"` y `pet.available = true` | Mauricio Hernandez|
+| ReturnRecord | get | La `adoption` debe existir; excepcion si no tiene `returnRecord`| Mauricio Hernandez|
+| ReturnRecord | update | La `adoption` y el `returnRecord` deben existir | Mauricio Hernandez |
+| ReturnRecord | update | La `adoption` y el `returnRecord` deben existir | Mauricio Hernandez |
+| Adopter | create | `name` y `email` obligatorios; `email` no se debe repetir entre adopters | Sharon Castilla|
+| Adopter | get | Excepcion si no existe | Sharon Castilla | 
+| Adopter | update | El `adopter` debe existir; si cambia el `email`, validar unicidad excluyendo el propio registro | Sharon Castilla | 
+| Adopter | delete | No se puede eliminar si tiene `adoptions`, `messages` o `reviews` asociadas| Sharon Castilla |
+| TrialCohabitation | create | La `adoption` debe existir y no tener ya un `trialCohabitation`; `startDate` obligatoria; si hay `endDate`, debe ser posterior a `startDate` | Sharon Castilla | 
+| TrialCohabitation | get | La `adoption` debe existir; excepcion si no tiene `trialCohabitation` | Sharon Castilla|
+| TrialCohabitation | update | La `adoption` y el `trialCohabitation` deben existir | Sharon Castilla |
+| TrialCohabitation | delete | La `adoption` y el `trialCohabitation` deben existir | Sharon Castilla |
+| Notification | create | El `shelter` debe existir; `channel` debe ser uno de `EMAIL`, `SMS`, `PUSH`; `message` debe ser obligatorio | Sharon Castilla |
+| Notification | get | El `shelter` debe existir; la `notification` debe pertenecer a ese `shelter` | Sharon Castilla |
+| Notification | update | La `notification` debe existir y pertenecer al `shelter` indicado | Sharon Castilla|
+| Notification | delete | La `notification` debe existir y pertenecer al `shelter` indicado | Sharon Castilla|
+| Veterinarian | create | `name`, `email` y `specialty` son obligatorios; si se referencia un `shelter`, debe existir | Sneyder Mendez |
+| Veterinarian  | get | Excepcion si no existe | Sneyder Mendez | 
+| Veterinarian | update | El `veterinarian` debe existir | Sneyder Mendez|
+| Veterinarian | delete | No se puede eliminar si tiene `registeredEvents` o `adoptions` asociados | Sneyder Mendez|
+| VaccinationRecord | create | El `pet` debe existir y no tener ya un `vaccinationRecord`; `vaccinesApplied` debe ser obligatorio | Sneyder Mendez |
+| VaccinationRecord | get | El `pet` debe existir, excepcion si no tiene un `vaccinationRecord` | Sneyder Mendez|
+| VaccinationRecord | update | El `pet` y el `vaccinationRecord` deben existir | Sneyder Mendez | 
+| VaccinationRecord | delete | El `pet` y el `vaccinationRecord` deben existir | Sneyder Mendez | 
+| LifeEvent | create | El `pet` debe existir; si se referencia `veterinarian`, debe existir; `type` y `date` obligatorios | Sneyder Mendez |
+| LifeEvent | get | El `pet` debe existir; el `lifeEvent` debe pertenecer a ese `pet`| Sneyder Mendez |
+| LifeEvent| update | El `lifeEvent` debe existir y pertenecer al `pet` indicado | Sneyder Mendez |
+| LifeEvent| delete | El `lifeEvent` debe existir y pertenecer al `pet` indicado | Sneyder Mendez |
