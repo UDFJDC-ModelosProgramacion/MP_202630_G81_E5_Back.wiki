@@ -1,3 +1,5 @@
+##Historias de Usuario
+
 | ID | Nombre | Resumen | Detalla | Revisa |
 |---|---|---|---|---|
 |HU01|Registrar mascota| Como administrador de refugio quiero registrar una mascota con nombre, especie y edad válidos para publicarla como disponible para adopción| Kevin Zambrano | Mauricio Hernández|
@@ -8,7 +10,7 @@
 |HU06|Registrar devolución de una mascota| Como administrador de refugio quiero registrar la devolución de una mascota adoptada con fecha y motivo para dejar constancia y poder volver a ofrecerla en adopción| Mauricio Hernández |Kevin Zambrano|
 
 
-## Detalle de las historias de usuario
+## Detalle de historias de usuario
 
 <html>
 <body>
