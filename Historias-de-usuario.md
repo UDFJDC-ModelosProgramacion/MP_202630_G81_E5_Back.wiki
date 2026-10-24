@@ -11,7 +11,9 @@
 | HU07 | Registrar y gestionar adoptante | Como adoptante quiero registrar mis datos personales (nombre, correo electrónico y teléfono) para poder participar en los procesos de adopción | Sharon Castilla |  Mauricio Hernández |
 | HU08 | Gestionar convivencia de prueba | Como administrador de refugio quiero registrar la convivencia de prueba de una adopción con fecha de inicio y fecha de fin opcional para hacer seguimiento al periodo de prueba | Sharon Castilla |  Mauricio Hernández |
 | HU09 | Gestionar notificaciones del refugio | Como administrador de refugio quiero enviar notificaciones por un canal válido (EMAIL, SMS o PUSH) con un mensaje para mantener informados a los usuarios | Sharon Castilla |  Mauricio Hernández |
-
+| HU10 | Gestionar refugios | Como administrador de refugio quiero registrar y administrar refugios con nombre y ciudad válidos para organizar las mascotas y los eventos de cada uno | Ángela Puentes | ... | 
+| HU11 | Gestionar eventos del refugio | Como administrador de refugio quiero programar eventos con nombre y fecha para convocar a los adoptantes a jornadas y ferias | Ángela Puentes | ... | 
+| HU12 | Enviar y gestionar mensajes | Como adoptante quiero enviar mensajes no vacíos para comunicarme durante mi proceso de adopción | Ángela Puentes | .... |
 
 ## Detalle de las historias de usuario
 ### HU01 - Registrar una mascota
@@ -86,5 +88,4 @@
 | Gestionar notificaciones del refugio | Como administrador de refugio quiero enviar notificaciones por un canal válido (EMAIL, SMS o PUSH) con un mensaje para mantener informados a los usuarios. |
 | Criterios de aceptación              | **1. Crear notificación válida.** Dado un refugio existente, cuando envío un canal EMAIL, SMS o PUSH y un mensaje no vacío, entonces la notificación se guarda asociada a ese refugio y aparece en su lista.<br>**2. Canal inválido.** Cuando el canal no es EMAIL, SMS ni PUSH, entonces el sistema rechaza la operación y muestra un mensaje de error.<br>**3. Mensaje obligatorio.** Cuando el mensaje es nulo o vacío, entonces el sistema rechaza la operación y muestra un mensaje de error.<br>**4. Refugio inexistente.** Cuando el refugio no existe, al crear o consultar sus notificaciones, entonces el sistema muestra un mensaje de que no fue encontrado.<br>**5. Consultar notificaciones.** Dado un refugio con notificaciones, cuando abro su lista, entonces veo todas y puedo abrir el detalle de cada una. Si la notificación no existe, el sistema muestra un mensaje de que no fue encontrada.<br>**6. Notificación de otro refugio.** Dada una notificación que pertenece a otro refugio, cuando intento consultarla, editarla o borrarla, entonces el sistema rechaza la operación y muestra un mensaje de error.<br>**7. Editar notificación.** Dada una notificación propia, cuando cambio el canal o el mensaje con valores válidos, entonces los cambios se guardan; si no son válidos, se rechaza el cambio.<br>**8. Borrar notificación.** Dada una notificación propia, cuando la elimino, entonces desaparece de la lista del refugio. |
 | Mockup | <img width="700" alt="HU09 Notificaciones del refugio" src="https://github.com/user-attachments/assets/c92db7f0-805d-4b66-95a1-2b389ba28693" /> |
-
 
