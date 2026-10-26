@@ -11,9 +11,9 @@
 | HU07 | Registrar y gestionar adoptante | Como adoptante quiero registrar mis datos personales (nombre, correo electrónico y teléfono) para poder participar en los procesos de adopción | Sharon Castilla |  Mauricio Hernández |
 | HU08 | Gestionar convivencia de prueba | Como administrador de refugio quiero registrar la convivencia de prueba de una adopción con fecha de inicio y fecha de fin opcional para hacer seguimiento al periodo de prueba | Sharon Castilla |  Mauricio Hernández |
 | HU09 | Gestionar notificaciones del refugio | Como administrador de refugio quiero enviar notificaciones por un canal válido (EMAIL, SMS o PUSH) con un mensaje para mantener informados a los usuarios | Sharon Castilla |  Mauricio Hernández |
-| HU10 | Gestionar refugios | Como administrador de refugio quiero registrar y administrar refugios con nombre y ciudad válidos para organizar las mascotas y los eventos de cada uno | Ángela Puentes | ... | 
-| HU11 | Gestionar eventos del refugio | Como administrador de refugio quiero programar eventos con nombre y fecha para convocar a los adoptantes a jornadas y ferias | Ángela Puentes | ... | 
-| HU12 | Enviar y gestionar mensajes | Como adoptante quiero enviar mensajes no vacíos para comunicarme durante mi proceso de adopción | Ángela Puentes | .... |
+| HU10 | Gestionar refugios | Como administrador de refugio quiero registrar y administrar refugios con nombre y ciudad válidos para organizar las mascotas y los eventos de cada uno | Ángela Puentes | Kevin Zambrano | 
+| HU11 | Gestionar eventos del refugio | Como administrador de refugio quiero programar eventos con nombre y fecha para convocar a los adoptantes a jornadas y ferias | Ángela Puentes | Kevin Zambrano | 
+| HU12 | Enviar y gestionar mensajes | Como adoptante quiero enviar mensajes no vacíos para comunicarme durante mi proceso de adopción | Ángela Puentes | Kevin Zambrano |
 
 ## Detalle de las historias de usuario
 ### HU01 - Registrar una mascota
