@@ -125,6 +125,9 @@
 | Criterios de aceptación | **1. Crear veterinario válido.** Dados un nombre, un correo y una especialidad no vacíos, cuando envío el formulario, entonces el veterinario se guarda y puedo consultarlo. El refugio es opcional.<br>**2. Datos obligatorios.** Cuando el nombre, el correo o la especialidad son nulos o vacíos, entonces el sistema rechaza la operación y muestra un mensaje de error.<br>**3. Refugio inexistente.** Cuando indico un refugio que no existe, entonces el sistema rechaza la operación y muestra un mensaje de error.<br>**4. Consultar veterinarios.** Dados veterinarios registrados, cuando abro el listado, entonces veo todos y puedo abrir el detalle de cada uno. Si el veterinario no existe, el sistema muestra un mensaje de que no fue encontrado.<br>**5. Editar veterinario.** Dado un veterinario existente, cuando cambio sus datos con valores válidos, entonces los cambios se guardan y conserva su refugio original; si los datos son inválidos, se rechaza el cambio. Si no existe, muestra un mensaje de que no fue encontrado.<br>**6. Borrar veterinario.** Dado un veterinario sin eventos de vida ni adopciones asociados, cuando lo elimino, entonces desaparece del sistema; si tiene alguno de los dos, el sistema rechaza la operación y muestra un mensaje de error. Si no existe, muestra un mensaje de que no fue encontrado. |
 | Mockup | PENDIENTE |
 
+<img width="1760" height="1116" alt="HU13 · Listado de veterinarios@1x" src="https://github.com/user-attachments/assets/47abcd3d-b2ef-4aa3-8e2a-449d68b98f92" />
+<img width="1760" height="1918" alt="HU13 · Registrar veterinario@1x" src="https://github.com/user-attachments/assets/fc0617e1-401c-4d63-b803-4dc4d8b33de8" />
+
 ### HU14 - Gestionar carnet de vacunación
 
 | Elemento | Descripción |
